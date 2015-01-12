@@ -1,6 +1,6 @@
 GEMFILE
 
-gem 'pg'
+`gem 'pg'`
 
 and run bundle command
 
