@@ -5,7 +5,7 @@ gem 'pg'
 and run bundle command
 
 DATABASE.YML
-
+```yml
 default: &default
   adapter: postgresql
   encoding: unicode
@@ -26,7 +26,7 @@ production:
   <<: *default
   database: yourdb_production
   password: <%= ENV['YOURDB_DATABASE_PASSWORD'] %>
-
+```
 
 INITIATE POSTGRESQL
 
