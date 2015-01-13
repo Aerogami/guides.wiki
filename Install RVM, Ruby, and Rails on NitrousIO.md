@@ -30,4 +30,16 @@ Install Rails.
 gem install rails
 ```
 
+NitrousIO's `.gemrc` already disables rdoc installation. You can confirm this by opening `~/.gemrc`. You should see the following lines.
+
+```
+install: --no-rdoc --no-ri
+update: --no-rdoc --no-ri
+gem: --no-rdoc --no-ri
+```
+
+If `.gemrc` does not exist, create it under your home directory and add aforementioned lines. Make sure hidden files are visible, otherwise you will not be able to see the file.
+
+Restart your console to be safe.
+
 [1]: https://rvm.io/rvm/install
