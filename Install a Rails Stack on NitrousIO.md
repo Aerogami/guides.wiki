@@ -1,3 +1,9 @@
+# Installing a Rails Stack on NitrousIO
+
+In this guide we will install and set up RVM, Ruby, Postgresql, and Rails.
+
+## Installing RVM
+
 Follow the two initial steps in [RVM's][1] installation guide.
 
 ```
@@ -17,14 +23,20 @@ Then run the following command in the console.
 unset GEM_HOME
 ```
 
-Restart the console, and install Ruby.
+Restart the console to install Ruby.
+
+## Installing Ruby
+
+Check what versions of Ruby are available and install your preferred version using the following commands.
 
 ```
 rvm list known
 rvm install [version]
 ```
 
-Install Rails.
+## Installing Rails
+
+Use bundler to install Rails.
 
 ```
 gem install rails
@@ -41,5 +53,26 @@ gem: --no-rdoc --no-ri
 If `.gemrc` does not exist, create it under your home directory and add aforementioned lines. Make sure hidden files are visible, otherwise you will not be able to see the file.
 
 Restart your console to be safe.
+
+## Installing Postgresql
+
+NitrousIO distros use parts for package installing.
+
+```
+parts install postgresql
+parts start postgresql
+```
+
+## Starting Rails
+
+Create a new app and start it. Rails 4.2 might require you change the IP address binding for Webrick.
+
+```
+rails new appname -d postgresql
+cd appname
+rails s -b, --binding=0.0.0.0
+```
+
+
 
 [1]: https://rvm.io/rvm/install
