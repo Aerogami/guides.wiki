@@ -1,10 +1,13 @@
-GEMFILE
+# Postgres installation on Cloud9 IDE
+
+add the following to your gemfile:
 
 `gem 'pg'`
 
 and run bundle command
 
-DATABASE.YML
+change your database.yml file with the following:
+
 ```yml
 default: &default
   adapter: postgresql
@@ -28,17 +31,40 @@ production:
   password: <%= ENV['YOURDB_DATABASE_PASSWORD'] %>
 ```
 
-INITIATE POSTGRESQL
+## Initiate Postgres
 
-1. sudo service postgresql start
-2. sudo sudo -u postgres psql ( connect to postgres user )
-3. \password - ( define a password )
-4. create user "your_user" with password 'your_password' with superuser;
-5. create database "yourdb_development" owner "your_user";
-6. \list ( check if your db is there )
-7. show hba_file; ( find hba_file path and get its path )
-8. \q ( exit postgres command line )
-9. sudo sudo nano /etc/postgresql/9.3/main/pg_hba.conf ( edit hba_file )
-10. local 	all 	all 	md5 ( change peer to md5 )
-11. ctrl x + Y ( to exit file and save it )
-12. sudo service postgresql restart ( restart postgresql server )
+start your postgres client
+`sudo service postgresql start`
+
+then connect to your postgres user
+`sudo sudo -u postgres psql`
+
+then define a password
+`\password`
+
+create own user
+`create user "your_user" with password 'your_password' with superuser;`
+
+create your own database
+`create database "yourdb_development" owner "your_user";`
+
+chech if your db exists
+`\list`
+
+find hba_file path and get its path
+`show hba_file;`
+
+exit postgres command line
+`\q`
+
+edit hba_file
+`sudo sudo nano /etc/postgresql/9.3/main/pg_hba.conf`
+
+change the word peer to md5, to read as follows
+`local 	all 	all 	md5`
+
+to exit file and save it
+`ctrl x + Y`
+
+restart postgresql server
+`sudo service postgresql restart`
