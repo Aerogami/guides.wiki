@@ -1,6 +1,6 @@
 # Installing a Rails Stack on NitrousIO
 
-In this guide we will install and set up RVM, Ruby, Postgresql, and Rails.
+In this guide we will install and set up RVM, Ruby, Postgresql, and Rails, and connect the VM to Github.
 
 ## Installing RVM
 
@@ -73,6 +73,8 @@ cd appname
 rails s -b, --binding=0.0.0.0
 ```
 
+## Adding Github Key
 
+Assuming you have connected your Github account, navigate to the boxes page and click on the box to open its profile. Click the link at the bottom that says "Reveal Public Key." Once the key is revealed, an additional link on the right-hand side will appear. It should say "Add to Github." Go ahead and click that, and sooner after it should confirm that the key was added. You can navigate to Github to confirm this change.
 
 [1]: https://rvm.io/rvm/install
