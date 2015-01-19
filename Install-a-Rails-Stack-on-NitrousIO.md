@@ -73,6 +73,12 @@ cd appname
 rails s -b, --binding=0.0.0.0
 ```
 
+You can make your life easier by creating an alias to the rails server command. Open `~/.bashrc` (click the "Show Hidden Files" button if `.bashrc` isn't visible) and add the following line.
+
+```
+alias server='rails s -b, --binding=0.0.0.0'
+```  
+
 ## Adding Github Key
 
 Assuming you have connected your Github account, navigate to the boxes page and click on the box to open its profile. Click the link at the bottom that says "Reveal Public Key." Once the key is revealed, an additional link on the right-hand side will appear. It should say "Add to Github." Go ahead and click that, and sooner after it should confirm that the key was added. You can navigate to Github to confirm this change.
