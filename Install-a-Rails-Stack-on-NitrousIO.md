@@ -77,7 +77,9 @@ You can make your life easier by creating an alias to the rails server command. 
 
 ```
 alias server='rails s -b, --binding=0.0.0.0'
-```  
+```
+
+This will allow you to connect to the rails server by simply typing 'server' on the command line.  
 
 ## Adding Github Key
 
