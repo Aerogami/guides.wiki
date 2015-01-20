@@ -2,17 +2,17 @@
 
 new custom private workspace
 
-'''
+```
 gpg --keyserver hkp://keys.gnupg.net --recv-keys D39DC0E3
-'''
+```
 
-'''
+```
 curl -L https://get.rvm.io | sudo bash -s stable --ruby
-'''
+```
 
-'''
+```
 gem install rails
-'''
+```
 
 # Postgres installation on Cloud9 IDE
 
