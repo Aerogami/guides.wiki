@@ -16,6 +16,12 @@ The console might output a couple of warnings. You must amend `.bash_profile` to
 source ~/.profile
 ```
 
+or, for simplicty, run this line on your command line:
+
+```
+echo "source ~/.profile" >> ~/.bash_profile
+```
+
 Then run the following command in the console.
 
 ```
