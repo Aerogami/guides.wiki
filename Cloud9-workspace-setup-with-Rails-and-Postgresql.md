@@ -107,7 +107,9 @@ The aliases will be appended to your Cloud9 workspace .bashrc file.
 The final command will reload .bashrc into the current environment so you don’t have to log out and back in for the aliases to take effect.
 
 `$ echo 'alias server="rails server -b $IP -p $PORT"' >> ~/.bashrc`
+
 `$ echo 'alias guard="bundle exec guard"' >> ~/.bashrc`
+
 `$ . ~/.bashrc`
 
 Enter the following to avoid installation of gem documents.
