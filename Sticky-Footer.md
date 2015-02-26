@@ -7,7 +7,7 @@ Here is the code to create a sticky footer to your website:
         <%= yield %>
         <div id="push"></div>
       </div>
-      <footer></footer>
+      <footer class="site-footer"></footer>
     </body>
 
 
@@ -29,4 +29,12 @@ Here is the code to create a sticky footer to your website:
 
     #push {
       height: 40px;
+    }
+
+    .site-footer {
+      background-color: #F5F5F5;
+      height: 40px;
+      padding: 15px;
+      position: relative;
+      width: 100%;
     }
