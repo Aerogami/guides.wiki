@@ -1,4 +1,4 @@
-Here are some simple steps to create a sticky footer to your website:
+Here is the code to create a sticky footer to your website:
 
 ### HTML
 
