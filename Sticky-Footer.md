@@ -32,7 +32,7 @@ Here is the code to create a sticky footer to your website:
     .site-footer {
       background-color: #F5F5F5;
       height: 40px;
-      padding: 0 15px;
+      padding: 10px 15px 0;
       position: relative;
       width: 100%;
     }
