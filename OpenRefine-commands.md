@@ -1,4 +1,4 @@
-## You can find all GRELL functions in the official [OpenRefine wiki](https://github.com/OpenRefine/OpenRefine/wiki).
+### You can find all GRELL functions in the official [OpenRefine wiki](https://github.com/OpenRefine/OpenRefine/wiki).
 
 ### Add new column to project A, identical to a column in project B, based on a common column between the two projects.
 
