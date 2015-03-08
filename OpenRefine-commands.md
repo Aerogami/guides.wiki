@@ -1,8 +1,7 @@
 ### You can find all GRELL functions in the official [OpenRefine wiki](https://github.com/OpenRefine/OpenRefine/wiki).
 
 
-### You can find more examples in this School of Data [post].
-(http://schoolofdata.org/handbook/recipes/cleaning-spending-data-open-refine/)
+### You can find more examples in this School of Data [post](http://schoolofdata.org/handbook/recipes/cleaning-spending-data-open-refine/).
 
 ## Data Merging
 
