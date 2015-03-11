@@ -9,6 +9,10 @@
 
 cell.cross("Merge Test B", "HESA code").cells["Average Teaching Score"].value[0]
 
+#### Merge two columns in the same dataset.
+
+cells["col1"].value + " " + cells["col2"].value
+
 You can find more info and examples on this [post.](http://blog.ouseful.info/2011/05/06/merging-datesets-with-common-columns-in-google-refine/)
 
 ## Data Transform
