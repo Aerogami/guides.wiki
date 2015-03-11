@@ -7,11 +7,11 @@
 
 #### Add new column to project A, identical to a column in project B, based on a common column between the two projects.
 
-cell.cross("Merge Test B", "HESA code").cells["Average Teaching Score"].value[0]
+`cell.cross("Merge Test B", "HESA code").cells["Average Teaching Score"].value[0]`
 
 #### Merge two columns in the same dataset.
 
-cells["col1"].value + " " + cells["col2"].value
+`cells["col1"].value + " " + cells["col2"].value`
 
 You can find more info and examples on this [post.](http://blog.ouseful.info/2011/05/06/merging-datesets-with-common-columns-in-google-refine/)
 
@@ -19,8 +19,8 @@ You can find more info and examples on this [post.](http://blog.ouseful.info/201
 
 #### Transform date field to custom string.
 
-toString(value,"dd/MM/yyyy")
+`toString(value,"dd/MM/yyyy")`
 
 #### Replace some value.
 
-value.replace("old","new")
+`value.replace("old","new")`
