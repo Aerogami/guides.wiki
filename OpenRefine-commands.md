@@ -5,9 +5,9 @@
 
 ## Data Merging
 
-#### Add new column to project A, identical to a column in project B, based on a common column between the two projects.
+#### Add new column to project A, identical to a column in project B, based on a common column between the two projects. In project A, add new column based on Common Column, and add the following code to the terminal:
 
-`cell.cross("Merge Test B", "HESA code").cells["Average Teaching Score"].value[0]`
+`cell.cross("Project B", "Commom Column").cells["Column to Import from Project B"].value[0]`
 
 #### Merge two columns in the same dataset.
 
