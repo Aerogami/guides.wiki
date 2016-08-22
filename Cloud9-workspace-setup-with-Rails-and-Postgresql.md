@@ -67,7 +67,7 @@ production:
 
 `$ sudo service postgresql start`
 
-`$ sudo sudo -u postgres psql`
+`$ sudo -u postgres psql`
 
 `postgres=# CREATE USER username SUPERUSER PASSWORD 'password';`
 
