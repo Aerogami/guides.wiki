@@ -80,6 +80,8 @@ production:
 
 `$ echo "export PASSWORD=password" >> ~/.profile`
 
+`$ . ~/.profile`
+
 
 ## Update template1 postgresql for database.yml on cloud9:
 
